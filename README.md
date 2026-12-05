@@ -18,7 +18,7 @@ Bộ kiểm thử bao gồm cả kiểm thử phía quản trị viên (**Admin 
 - **Google Sheets – Test Cases URL:** [https://docs.google.com/spreadsheets/d/1BDj2GDrRwo57Pd_PU2GgXwDwqKWTOI15RB8Ds-x5Iqw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1BDj2GDrRwo57Pd_PU2GgXwDwqKWTOI15RB8Ds-x5Iqw/edit?usp=sharing)
 - **Google Sheets – Task Assignment & Progress URL:** [https://docs.google.com/spreadsheets/d/1pCoccrbKkJfXaAXW1ui2W3o84JUjxQJSs8s5MQHpoPg/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1pCoccrbKkJfXaAXW1ui2W3o84JUjxQJSs8s5MQHpoPg/edit?usp=sharing)
 - **Google Sheets – Defect List URL:** [https://docs.google.com/spreadsheets/d/1fIbgGFcDGK1-eBBoK4P1DFotBlaJpOoryl_POzfWrok/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1fIbgGFcDGK1-eBBoK4P1DFotBlaJpOoryl_POzfWrok/edit?usp=sharing)
-- **Google Slides – Final Presentation URL:** *Đợi bài cá nhân*
+- **Google Slides – Final Presentation URL:** [https://docs.google.com/presentation/d/1CrwViNQ27fmVT5Dd6iTgZ6vDvk-JVCSvJClCKWvH854/edit?usp=sharing](https://docs.google.com/presentation/d/1CrwViNQ27fmVT5Dd6iTgZ6vDvk-JVCSvJClCKWvH854/edit?usp=sharing)
 - **Google Drive – Test Report & Evidence URL (Xem Screenshots & Minh chứng kiểm thử):** [https://drive.google.com/drive/folders/1R86osQ2socVUL-MMhVIgLSae8S_RyIQ_?usp=sharing](https://drive.google.com/drive/folders/1R86osQ2socVUL-MMhVIgLSae8S_RyIQ_?usp=sharing)
 
 ---
