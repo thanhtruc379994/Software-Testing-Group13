@@ -8,7 +8,7 @@
 8. Website URL được lựa chọn để kiểm thử: https://demo.nopcommerce.com (Admin: https://admin-demo.nopcommerce.com) | Local Docker: http://localhost:8080 (Admin: http://localhost:8080/Admin)
 9. Danh sách thành viên và GitHub Username:
    - Thành viên 1 (Nhóm trưởng): Huỳnh Thị Thanh Trúc (23130350) - GitHub Username: thanhtruc379994 (https://github.com/thanhtruc379994)
-   - Thành viên 2: Trương Cao Doãn (23130064) - GitHub Username: D04N (https://github.com/D04N)
+   - Thành viên 2: Trương Cao Đoàn (23130064) - GitHub Username: 25D04N (https://github.com/25D04N)
    - Thành viên 3: Nguyễn Hữu Duy (23130075) - GitHub Username: DuyHuuNguyen (https://github.com/DuyHuuNguyen)
    - Thành viên 4: Mạc Chí Nguyên (23130211) - GitHub Username: macchinguyen123 (https://github.com/macchinguyen123)
-   - Thành viên 5: Lê Hữu Phước (23130251) - GitHub Username: lhphu (https://github.com/lhphu)
+   - Thành viên 5: Lê Hữu Phước (23130251) - GitHub Username: LeeHuuPhuoc (https://github.com/LeeHuuPhuoc)
